@@ -58,7 +58,7 @@ const weatherButton = document.getElementById("weatherButton");
 const weather = document.getElementById("weather");
 
 // Вставте сюди свій API-ключ
-const API_KEY = "16458f0d7e826e6917e96e29db960761";
+const API_KEY = "YOUR_API_KEY";
 
 weatherButton.addEventListener("click", function() {
 
